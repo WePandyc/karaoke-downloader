@@ -1,0 +1,22 @@
+[project]
+name = "karaoke-downloader"
+version = "1.0.0"
+description = "Descargador de musica y karaoke (sin voz con IA Demucs) desde YouTube en MP3 y FLAC, con editor de etiquetas integrado."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "yt-dlp>=2026.1.0",
+    "demucs>=4.1.0",
+    "numpy>=2.0.0",
+    "mutagen>=1.47.0",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.10.0",
+    "pillow>=10.0.0",
+]
+
+[project.gui-scripts]
+karaoke-downloader = "karaoke_downloader:main"

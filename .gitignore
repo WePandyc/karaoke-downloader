@@ -1,0 +1,36 @@
+# Entornos virtuales y caches de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Artefactos de compilacion de PyInstaller
+build/
+dist/
+*.spec
+*.spec.bak
+
+# Binarios grandes (FFmpeg y ejecutables se suben a GitHub Releases, no al codigo)
+ffmpeg/
+*.exe
+*.zip
+
+# Archivos de audio temporales / descargas locales
+*.mp3
+*.flac
+*.wav
+*.webm
+*.m4a
+_temp_karaoke/
+separated/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
